@@ -509,7 +509,6 @@
         .table tbody tr:hover {
             background-color: #fbfcfe;
         }
-        }
     </style>
     @stack('styles')
 </head>
